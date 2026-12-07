@@ -74,6 +74,8 @@ const hakeeem = {
 
 <img src="https://streak-stats.demolab.com?user=ArloDel&theme=tokyonight&hide_border=true" />
 
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar" />
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArloDel&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
