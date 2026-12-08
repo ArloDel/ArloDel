@@ -69,14 +69,14 @@ const hakeeem = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ArloDel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArloDel&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+<img height="165" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+<img height="165" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=ArloDel&theme=tokyonight&hide_border=true" />
 
 <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ArloDel&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details" />
 
 </div>
 
